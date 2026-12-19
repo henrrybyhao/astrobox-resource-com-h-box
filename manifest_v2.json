@@ -3,7 +3,7 @@
     "id": "com.h.box",
     "restype": "quick_app",
     "name": "box工具箱",
-    "description": "box工具箱【付费版】\n 🔥 30+精选工具合集！\n 💸 3元激活！\n 📩 官方交流群：1078439782\n提建议、反馈问题，一起完善工具！\n你的赞助=持续更新动力，感谢支持～\n修复日志:\n1修复长笔记问题\n2修复清理文件问题\n3修复清理时间过长问题\n4更新适配\n5.修复性能测试问题\n6添加适配AstroBox插件(进QQ群下载手动安装)\n13 修复已知问题增加稳定性\n\nApp问题：若发现连接手表失败，可重新在小米运动健康中连接手表后清空后台。重新打开，即可连接成功。\n 在爱发电。认证通过之前，请去网站购买，否则可能发卡不及时（本人只有周末在发卡只能手动）安卓应用链接 box工具箱2.0.1_sign.apk\n配套apk",
+    "description": "box工具箱【付费版】\n 🔥 30+精选工具合集！\n 💸 3元激活！\n 📩 官方交流群：1078439782\n提建议、反馈问题，一起完善工具！\n你的赞助=持续更新动力，感谢支持～\n\nApp问题：若发现连接手表失败，可重新在小米运动健康中连接手表后清空后台。重新打开，即可连接成功。\n 在爱发电。认证通过之前，请去网站购买，否则可能发卡不及时（本人只有周末在发卡只能手动）安卓应用链接 box工具箱2.0.1_sign.apk\n配套apk\n\n## 更新日志｜2.2.1\n\n1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。",
     "preview": [
       "media/01-start.png",
       "media/03-answer-book.png",
@@ -41,10 +41,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -52,10 +56,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -63,10 +71,14 @@
       ]
     },
     "xmrw6": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -74,10 +86,14 @@
       ]
     },
     "xmb10": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -85,10 +101,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -96,10 +116,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -107,10 +131,14 @@
       ]
     },
     "xmb11": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -118,10 +146,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -129,10 +161,14 @@
       ]
     },
     "xmb9": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -140,10 +176,14 @@
       ]
     },
     "xmb9p": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -151,10 +191,14 @@
       ]
     },
     "xmws3": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -162,10 +206,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -173,10 +221,14 @@
       ]
     },
     "xmws441": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -184,10 +236,14 @@
       ]
     },
     "xmws4": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -195,10 +251,14 @@
       ]
     },
     "xmws541": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -206,10 +266,14 @@
       ]
     },
     "xmws5": {
-      "version": "2.1.12",
-      "file_name": "downloads/com.h.box.release.2.1.12-手环11首页修复.rpk",
-      "versionCode": 32,
+      "version": "2.2.1",
+      "file_name": "downloads/com.h.box.release.2.2.1-四机UI适配.rpk",
+      "versionCode": 33,
       "updatelogs": [
+        {
+          "version": "2.2.1",
+          "content": "1. 优化计算器按键响应，调整手环 Pro 键盘布局，减少四周留白。\n2. 优化手环和手表上的字号、标题换行与按钮位置，修复部分卡片错位和圆屏边缘遮挡。\n3. 修复从工具箱首页连接 AstroBox 插件后，部分情况下未自动进入“手机连接”页面的问题。"
+        },
         {
           "version": "2.1.12",
           "content": "更新列表ui\n更新输入法\n更新应用\n更新列表\n修复ui\n适配9pro\n适配10pro"
@@ -217,5 +281,14 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "Box 工具箱助手"
+        }
+      ]
+    }
+  }
 }
